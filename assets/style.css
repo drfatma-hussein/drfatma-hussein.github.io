@@ -60,6 +60,8 @@ h1 .gold{color:var(--gold-soft);display:block;font-size:.68em;margin-top:8px}
   box-shadow:0 12px 30px rgba(18,140,126,.45);flex:1 1 230px}
 .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:2px solid rgba(239,217,138,.8);flex:1 1 170px}
 .hero-facts{display:grid;grid-template-columns:1fr;gap:12px;margin-top:32px;font-size:1.05rem;font-weight:700;color:#FFE9F2}
+.hero p.aka{margin-top:14px;font-size:.95rem;font-weight:600;color:#FFD9E8;opacity:.9}
+footer .aka{margin-top:6px;font-size:.92rem;opacity:.85}
 .hero-facts div{display:flex;align-items:flex-start;gap:10px}
 .hero-facts svg{flex:0 0 22px;margin-top:4px;color:var(--gold-soft)}
 .hero::before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;
