@@ -5,10 +5,6 @@
 ## الصفحات
 - [الرئيسية](https://drfatma-hussein.github.io/): الخدمات، العروض، الصور وطرق التواصل.
 - [الخدمات](https://drfatma-hussein.github.io/#services): قائمة الخدمات كاملة.
-- [إزالة الشعر بالليزر](https://drfatma-hussein.github.io/laser-hair-removal): جلسات الليزر للوجه والجسم بعد تقييم البشرة.
-- [علاج حب الشباب وآثاره](https://drfatma-hussein.github.io/acne-treatment): الحبوب النشطة وآثارها والحفر والتصبغات.
-- [علاج تساقط الشعر](https://drfatma-hussein.github.io/hair-loss-treatment): تقييم السبب، بلازما، ميزوثيرابي، ليزر كاب.
-- [التقشير وتجديد البشرة](https://drfatma-hussein.github.io/skin-renewal): تنظيف عميق، ماسك كربوني، ديرما بن، فراكشنال ليزر.
 - [أسئلة شائعة](https://drfatma-hussein.github.io/faq): العنوان، المواعيد، الحجز، الأرقام والمناطق.
 - [عروضنا](https://drfatma-hussein.github.io/offers): بوسترات العروض الحالية.
 - [الصور](https://drfatma-hussein.github.io/gallery): صور المركز.
