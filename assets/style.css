@@ -190,7 +190,7 @@ h2::after{content:"";display:block;width:86px;height:7px;border-radius:99px;
 @media (min-width:760px){
   .vcard.feat{grid-template-columns:minmax(0,320px) minmax(0,1fr);align-items:start}
   .vcard.feat .playbtn{margin:0}
-  .vcard.feat .feat-body{padding:22px 26px}
+  .vcard.feat .feat-body{padding:22px 26px;align-self:center}
 }
 .playbtn{display:block;width:100%;padding:0;border:0;background:#150c11;position:relative;cursor:pointer;line-height:0}
 .playbtn img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
