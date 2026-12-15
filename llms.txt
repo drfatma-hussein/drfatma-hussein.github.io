@@ -9,6 +9,12 @@
 - [علاج حب الشباب وآثاره](https://drfatma-hussein.github.io/acne-treatment): الحبوب النشطة وآثارها والحفر والتصبغات.
 - [علاج تساقط الشعر](https://drfatma-hussein.github.io/hair-loss-treatment): تقييم السبب، بلازما، ميزوثيرابي، ليزر كاب.
 - [التقشير وتجديد البشرة](https://drfatma-hussein.github.io/skin-renewal): تنظيف عميق، ماسك كربوني، ديرما بن، فراكشنال ليزر.
+- [الديرمابن](https://drfatma-hussein.github.io/dermapen): وخز دقيق لتحفيز الكولاجين للمسام وآثار الحبوب.
+- [الليزر الكربوني](https://drfatma-hussein.github.io/carbon-laser): طبقة كربون بعدها ليزر للبشرة الدهنية والمسام.
+- [البيلينج البارد](https://drfatma-hussein.github.io/cold-peel): تقشير بمستحضر بارد للطبقة السطحية.
+- [السكين بوستر](https://drfatma-hussein.github.io/skin-booster): حمض هيالورونيك داخل البشرة للترطيب والنضارة.
+- [الهيدرافيشل](https://drfatma-hussein.github.io/hydrafacial): تنظيف عميق وترطيب للدهون والرؤوس السوداء.
+- [الليزر كاب](https://drfatma-hussein.github.io/laser-cap): ضوء منخفض الطاقة لفروة الراس داخل خطة تساقط الشعر.
 - [أسئلة شائعة](https://drfatma-hussein.github.io/faq): العنوان، المواعيد، الحجز، الأرقام والمناطق.
 - [عروضنا](https://drfatma-hussein.github.io/offers): بوسترات العروض الحالية.
 - [الصور](https://drfatma-hussein.github.io/gallery): صور المركز.
