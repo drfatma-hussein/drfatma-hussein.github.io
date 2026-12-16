@@ -394,11 +394,11 @@ footer b{color:#fff;display:block;font-size:1.15rem;margin-bottom:8px}
 .hero-facts{color:#F6ECDC}
 .hero p.aka{color:#E4D3B4}
 @media (min-width:860px){
-  .hero{padding:86px 0 92px;
+  .hero{padding:64px 0 70px;
     background:
-      linear-gradient(90deg,rgba(7,26,19,.95) 0%,rgba(7,26,19,.93) 38%,rgba(7,26,19,.55) 57%,rgba(7,26,19,.10) 76%,rgba(7,26,19,0) 100%),
-      url('/img/hero-sign.jpg') center / cover no-repeat,
-      linear-gradient(160deg,#0E3A2A,#071C15)}
+      linear-gradient(90deg,rgba(6,26,19,1) 0%,rgba(6,26,19,.98) 34%,rgba(6,26,19,.76) 50%,rgba(6,26,19,.18) 68%,rgba(6,26,19,0) 100%),
+      url('/img/hero-sign-sign.jpg') right center / auto 100% no-repeat,
+      #071C15}
   .hero-grid{display:block}
   .hero-brand{display:none !important}
   .hero-copy{max-width:620px;margin-right:auto}
