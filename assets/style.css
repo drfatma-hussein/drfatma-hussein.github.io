@@ -387,7 +387,7 @@ footer b{color:#fff;display:block;font-size:1.15rem;margin-bottom:8px}
 .hero{
   padding:calc(83.4vw + 26px) 0 64px;
   background:
-    url('/img/hero-sign-sign.jpg') top center / 100% auto no-repeat,
+    url('/img/hero-sign-sign.jpg?v=2') top center / 100% auto no-repeat,
     linear-gradient(160deg,#0E3A2A 0%,#0A2A1F 60%,#071C15 100%)}
 .hero::before,.hero::after{display:none}
 .hero p.lead{color:#F6ECDC}
@@ -397,7 +397,7 @@ footer b{color:#fff;display:block;font-size:1.15rem;margin-bottom:8px}
   .hero{padding:64px 0 70px;
     background:
       linear-gradient(90deg,rgba(6,26,19,1) 0%,rgba(6,26,19,.98) 34%,rgba(6,26,19,.76) 50%,rgba(6,26,19,.18) 68%,rgba(6,26,19,0) 100%),
-      url('/img/hero-sign-sign.jpg') right center / auto 100% no-repeat,
+      url('/img/hero-sign-sign.jpg?v=2') right center / auto 100% no-repeat,
       #071C15}
   .hero-grid{display:block}
   .hero-brand{display:none !important}
