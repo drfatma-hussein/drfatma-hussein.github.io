@@ -382,3 +382,26 @@ footer b{color:#fff;display:block;font-size:1.15rem;margin-bottom:8px}
   .faq-row{grid-template-columns:120px 1fr}
   .faq-cta{grid-template-columns:1fr 1fr}
 }
+
+/* ---------- gold wall sign hero banner ---------- */
+.hero{
+  padding:calc(37.5vw + 30px) 0 64px;
+  background:
+    url('/img/hero-sign.jpg') top center / 100% auto no-repeat,
+    linear-gradient(160deg,#0E3A2A 0%,#0A2A1F 60%,#071C15 100%)}
+.hero::before,.hero::after{display:none}
+.hero p.lead{color:#F6ECDC}
+.hero-facts{color:#F6ECDC}
+.hero p.aka{color:#E4D3B4}
+@media (min-width:860px){
+  .hero{padding:86px 0 92px;
+    background:
+      linear-gradient(90deg,rgba(7,26,19,.95) 0%,rgba(7,26,19,.93) 38%,rgba(7,26,19,.55) 57%,rgba(7,26,19,.10) 76%,rgba(7,26,19,0) 100%),
+      url('/img/hero-sign.jpg') center / cover no-repeat,
+      linear-gradient(160deg,#0E3A2A,#071C15)}
+  .hero-grid{display:block}
+  .hero-brand{display:none !important}
+  .hero-copy{max-width:620px;margin-right:auto}
+  .hero h1{font-size:clamp(2.2rem,4.2vw,3.4rem)}
+  .hero p.lead{max-width:34ch}
+}
