@@ -190,6 +190,7 @@ h2::after{content:"";display:block;width:86px;height:7px;border-radius:99px;
 .vcard.extra{display:none}
 .vcard.feat{grid-column:1/-1;display:grid;grid-template-columns:1fr;background:var(--panel)}
 .vcard.clinic .playbtn img{aspect-ratio:4/5}
+@media (max-width:759px){.vcard.xmas .playbtn img{aspect-ratio:1/1}}
 .vcard.feat .playbtn{max-width:none;margin:0}
 .vcard.feat .feat-body{padding:4px 18px 20px;text-align:right}
 .vcard.feat .cap{padding:10px 0;text-align:right;font-size:1.12rem}
