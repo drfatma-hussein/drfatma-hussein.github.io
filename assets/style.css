@@ -476,7 +476,8 @@ body{padding-bottom:86px}
 .bk-step h3{margin:0 0 10px;font-size:1.02rem;color:#0B3B2E;display:flex;align-items:center;gap:8px}
 .bk-step h3 b{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;
   border-radius:50%;background:#0B3B2E;color:#C9A961;font-size:.82rem;flex:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
+.bk .chips{display:flex;flex-wrap:wrap;gap:8px}
+.bk .chip::before{content:none;display:none}
 .chip{font:inherit;font-size:.9rem;font-weight:700;padding:11px 15px;border-radius:999px;
   border:1px solid rgba(11,59,46,.25);background:#fff;color:#0B3B2E;cursor:pointer;min-height:44px;line-height:1.2}
 .chip[aria-pressed="true"]{background:#0B3B2E;color:#F0EAD8;border-color:#0B3B2E}
