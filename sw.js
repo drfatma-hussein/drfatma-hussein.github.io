@@ -1,4 +1,4 @@
-const V = 'clinic-2026-12-19b';
+const V = 'clinic-2026-12-19c';
 const CORE = ['/', '/offers', '/gallery', '/videos', '/faq', '/booking',
   '/assets/style.css', '/img/logo.png', '/img/icon-192.png',
   '/img/apple-touch-icon-180.png', '/manifest.webmanifest'];
