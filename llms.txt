@@ -19,6 +19,8 @@
 - [عروضنا](https://drfatma-hussein.github.io/offers): بوسترات العروض الحالية.
 - [الصور](https://drfatma-hussein.github.io/gallery): صور المركز.
 - [الفيديوهات](https://drfatma-hussein.github.io/videos): فيديوهات وريلز من حساب المركز على تيك توك.
+- [تواصل معانا](https://drfatma-hussein.github.io/contact): العنوان، المواعيد، الأرقام، الحجز وتقييم جوجل.
+- [الوظائف](https://drfatma-hussein.github.io/jobs): وظيفة تمريض واستقبال في المركز.
 
 ## معلومات
 - الاسم: مركز د. فاطمة حسين للجلدية والتجميل والليزر.
