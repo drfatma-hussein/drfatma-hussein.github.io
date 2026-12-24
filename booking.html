@@ -121,9 +121,6 @@
 <script>
 (function () {
   var WA = '201021874262';
-  // مسار سلاق: نفس الحجز يتبعت كمان على قناة #bookings في سلاق المركز (عن طريق وسيط Apps Script)
-  var RELAY = 'https://script.google.com/macros/s/AKfycbxz8PrAjTSPx2-_H16Br7HYf4CtBWCPfRV46rWqrl0_TKa5F7bYpXXN50Q6C7yfvcI/exec';
-  var RELAY_TOKEN = 'clinic-booking-2026';
   var st = { svc: '', day: '', time: '' };
   var miss = document.getElementById('miss');
   var sum = document.getElementById('sum');
@@ -187,26 +184,6 @@
       + 'الاسم: ' + name + '\n'
       + 'الموبايل: ' + phone + '\n'
       + '(الحجز من موقع المركز)';
-    // (1) مسار الواتساب زي ما هو + (2) مسار سلاق في نفس اللحظة (عن طريق وسيط Apps Script)
-    try {
-      var now = new Date();
-      var bookedAt = now.toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
-        + ' - ' + now.toLocaleTimeString('ar-EG-u-nu-latn', { hour: '2-digit', minute: '2-digit' });
-      var payload = 'token=' + encodeURIComponent(RELAY_TOKEN)
-        + '&name=' + encodeURIComponent(name)
-        + '&phone=' + encodeURIComponent(phone)
-        + '&svc=' + encodeURIComponent(st.svc)
-        + '&day=' + encodeURIComponent(st.day)
-        + '&time=' + encodeURIComponent(st.time)
-        + '&at=' + encodeURIComponent(bookedAt);
-      fetch(RELAY, {
-        method: 'POST',
-        mode: 'no-cors',
-        keepalive: true,
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: payload
-      }).catch(function () {});
-    } catch (e) {}
     location.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
   });
 })();
