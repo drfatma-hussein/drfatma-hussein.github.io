@@ -9,8 +9,8 @@
   "id": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0B3B2E",
-  "theme_color": "#0B3B2E",
+  "background_color": "#2A0E3F",
+  "theme_color": "#2A0E3F",
   "categories": [
     "health",
     "medical",
