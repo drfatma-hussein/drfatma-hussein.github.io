@@ -1,9 +1,7 @@
-const V = 'clinic-2026-12-23a';
+const V = 'clinic-2026-12-19c';
 const CORE = ['/', '/offers', '/gallery', '/videos', '/faq', '/booking',
   '/assets/style.css', '/img/logo.png', '/img/icon-192.png',
-  '/img/apple-touch-icon-180.png', '/manifest.webmanifest',
-  '/img/offer-yearend-2026-12-24.jpg',
-];
+  '/img/apple-touch-icon-180.png', '/manifest.webmanifest'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(V).then(function (c) {
     return Promise.all(CORE.map(function (u) {
