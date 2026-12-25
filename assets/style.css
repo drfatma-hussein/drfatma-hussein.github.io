@@ -493,6 +493,7 @@ body{padding-bottom:86px}
   background:#1FA855;color:#fff;cursor:pointer;min-height:56px}
 .bk-go:active{transform:scale(.99)}
 .bk-hint{text-align:center;font-size:.86rem;color:#5c6b64;margin:10px 0 0;line-height:1.6}
+.bk-note{text-align:center;font-size:.76rem;color:#75837b;margin:8px 0 0;line-height:1.75}
 .bk-miss{color:#b3261e;font-weight:700;font-size:.88rem;margin-top:8px;min-height:1em}
 .bk-sum{margin-top:14px;padding:12px 14px;border-radius:12px;background:#F3EFE2;
   color:#0B3B2E;font-size:.9rem;line-height:1.7;display:none}
